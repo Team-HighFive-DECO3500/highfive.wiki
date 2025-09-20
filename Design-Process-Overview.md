@@ -5,7 +5,7 @@ This page documents our design process for the HighFive social cooking coordinat
 ---
 
 ## Project Summary
-Students in shared accommodations often find it difficult to maintain healthy eating habits because of time constraints, budget limitations, and the challenges of coordinating with housemates. HighFive is designed as a social cooking platform that helps students plan, prepare, and share meals together. By reducing decision fatigue and encouraging collaboration, the platform aims to make healthy eating easier. Our main audience is adults aged 18–25, particularly university students and young professionals living with two or more housemates.
+Students in shared accommodations often find it difficult to maintain healthy eating habits because of time constraints, budget limitations, and the challenges of coordinating with housemates. HighFive is designed as a social cooking platform that helps students plan, prepare, and share meals together. By reducing decision choices and encouraging collaboration, the platform aims to make healthy eating easier. Our main audience is adults aged 18–25, particularly university students living with housemates.
 
 ---
 
@@ -32,15 +32,21 @@ Our first concepts explored four areas: social meal coordination, quick recipe d
 
 We then created low-fidelity prototypes, including paper sketches and wireframes, to test these ideas. We experimented with group decision-making tools, recipe filtering, and communication methods. Testing helped us see what worked well and what confused users.
 
+"ATTACH THE IMAGES"
+
 ---
 
 ## Current Prototype (Week 9)
 We are now building an interactive prototype that brings these ideas together. So far, it includes a shared meal calendar, recipe discovery with filters, a group voting feature, and basic ingredient tracking. We are working on grocery store integration, real-time kitchen availability, and improved recipe sharing.
 
+"ATTACH THE IMAGES"
+
 ---
 
 ## User Testing Insights (Weeks 8–9)
 Initial testing showed that users liked the collaborative approach and found the group voting feature especially helpful. They said the interface felt intuitive but asked for more dietary options, better grocery integration, and clearer recipe displays. Based on this, we improved dietary filters, simplified group creation, and redesigned recipe layouts.
+
+"ATTACH THE IMAGES"
 
 ---
 
@@ -56,6 +62,8 @@ Our design is informed by theories from social and mobile computing. We draw on 
 
 ## Next Steps (Weeks 10–13)
 In the coming weeks, we plan to complete a high-fidelity prototype with full multi-user features and location-based recommendations. We will refine it based on further testing, prepare a poster and demo materials, and finalise documentation. The project will conclude with evaluation sessions and analysis of how well the platform supports collaboration.
+
+"ATTACH THE IMAGES"
 
 ---
 
