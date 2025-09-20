@@ -5,12 +5,12 @@ Welcome to the HighFive project wiki. This project is being developed as part of
 ---
 
 ## Project Overview
-HighFive is a social cooking coordination platform created to help students in shared living arrangements maintain healthy eating habits. It focuses on the challenges faced by university students and young professionals aged 18–25, who want to eat well but often struggle with time, budgeting, and the difficulties of coordinating meals with housemates.
+HighFive is a social cooking coordination platform created to help students in shared living arrangements maintain healthy eating habits. It focuses on the challenges faced by university students aged 18–25, who want to eat well but often struggle with time, budgeting, and the difficulties of coordinating meals with housemates.
 
 ---
 
 ## Problem Statement
-Students living together often face three main barriers to eating healthily: limited time, tight budgets, and poor coordination. Although many want to eat nutritious, enjoyable meals, decision fatigue and the absence of proper planning tools often push them towards quick, unhealthy options or eating alone.
+Students living together often face three main barriers to eating healthily: limited time, tight budgets, and poor coordination. Although many want to eat nutritious, enjoyable meals, decision choice and the absence of proper planning tools often push them towards quick, unhealthy options or eating alone.
 
 ---
 
@@ -29,7 +29,7 @@ This wiki documents our research, design process, and ongoing development. It in
 ---
 
 ## Key Project Information
-Our target audience is adults aged 18–25, especially students and young professionals in shared housing. The project is centred on healthy eating and collaborative cooking, with core values of health, affordability, time efficiency, and social connection. The work follows a 13-week development cycle during Semester 2, 2025. Team member details will be added as the project progresses.
+Our target audience is adults aged 18–25, especially students in shared housing. The project is centred on healthy eating and collaborative cooking, with core values of health, affordability, time efficiency, and social connection. The work follows a 13-week development cycle during Semester 2, 2025. Team member details will be added as the project progresses.
 
 ---
 
@@ -44,5 +44,3 @@ The repository is organised into folders for prototypes, research documentation,
 - Final presentation materials will also be shared here.  
 
 ---
-
-**DECO3500 Social & Mobile Computing, University of Queensland**
