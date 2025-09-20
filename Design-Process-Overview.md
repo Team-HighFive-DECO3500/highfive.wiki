@@ -1,5 +1,3 @@
-# Design Process Overview
-
 This page describes how our project developed over time:
 - Background research and insights
 - Idea development and iterations
