@@ -45,9 +45,4 @@ The repository is organised into folders for prototypes, research documentation,
 
 ---
 
-## Contact Information
-For questions or collaboration opportunities, please reach out to the development team through the course communication channels or via the GitHub repository.
-
----
-
 **DECO3500 Social & Mobile Computing, University of Queensland**
