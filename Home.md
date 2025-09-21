@@ -10,7 +10,7 @@ HighFive is a social cooking coordination platform created to help students in s
 ---
 
 ## Problem Statement
-Students living together often face three main barriers to eating healthily: limited time, tight budgets, and poor coordination. Although many want to eat nutritious, enjoyable meals, decision choice and the absence of proper planning tools often push them towards quick, unhealthy options or eating alone.
+Students living together often face three main barriers to eating healthily: limited time, tight budgets, and unbalanced responsibility share in shared kitchens.
 
 ---
 
