@@ -1,6 +1,1 @@
-
-Sadhika Sahoo
-Priya Verma
-Kiran Negi
-
-Rajanya Paul Choudhury
+Team Members: Sadhika Sahoo, Priya Verma, Kiran Negi, Cora Liu, and Rajanya Paul Choudhury.
